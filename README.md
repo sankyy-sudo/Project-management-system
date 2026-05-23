@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Computing Mind Technology PMS
 
 Enterprise project management system built with Next.js 15, TypeScript, Express, Prisma, PostgreSQL, JWT auth, RBAC, Socket.IO, Cloudinary, Nodemailer, Redux Toolkit, React Hook Form, Zod, Tailwind CSS, and ShadCN-style reusable UI components.
@@ -56,3 +57,7 @@ Seed login:
 ## Modules Included
 
 Authentication, dashboards, projects, milestones, tasks, subtasks, comments, task history, time tracking, chat, attendance, leaves, clients, invoices, feedback, files, notifications, analytics, RBAC, pagination, search, validation, global errors, rate limiting, Helmet, CORS, logging, Docker, and seed data.
+=======
+# Project-management-system
+Project-management-system
+>>>>>>> 10cfc3db9e596aaebd37ddcfcfa69001336f223c
